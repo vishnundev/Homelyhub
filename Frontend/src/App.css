@@ -1,0 +1,66 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+:root {
+  --primary-color: #0e8b53;
+  --primary-color-hover: #0a6b41;
+  --secondary-color: #ff3d00;
+  --text-color: #374151;
+  --background-color: #fff;
+  --border-radius: 8px;
+  --box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+body {
+  padding: 0;
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  color: var(--text-color);
+  background-color: var(--background-color);
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+  border-radius: var(--border-radius);
+  transition: background-color 0.3s ease;
+  min-width: 120px;
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-color-hover);
+  border-color: var(--primary-color-hover);
+}
+
+.btn-secondary {
+    background-color: #6c757d;
+    border-color: #6c757d;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-control {
+    border-radius: var(--border-radius);
+    padding: 12px 16px;
+}
+
+.form-control:focus {
+    box-shadow: 0 0 0 0.2rem rgba(14, 139, 83, 0.25);
+    border-color: var(--primary-color);
+}
+
+.form-wrapper {
+  max-width: 500px;
+  margin: 4rem auto;
+  padding: 2.5rem 3rem;
+  box-shadow: var(--box-shadow);
+  border-radius: var(--border-radius);
+  background-color: #f9f9f9;
+}
+
+.form-wrapper h1 {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-weight: 600;
+}

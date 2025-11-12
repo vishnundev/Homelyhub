@@ -1,0 +1,12 @@
+# Dependencies
+/node_modules
+
+# Secrets (MOST IMPORTANT)
+.env
+.env.*
+
+# System files
+.DS_Store
+
+# IDE configuration
+/.vscode

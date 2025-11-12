@@ -1,0 +1,223 @@
+/* src/css/Home.css */
+.header {
+  width: 100%;
+  margin: 0 auto;
+  height: 5.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2rem;
+  background: #ffff;
+  border-bottom: 1px solid #ebebeb;
+}
+
+.web_logo {
+  color: var(--primary-color);
+  font-size: 2rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+/* --- Search Bar Styles --- */
+.search_filter {
+  height: 50%;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.searchbar {
+  display: flex;
+  align-items: center;
+  border-radius: 50px;
+  height: 50px;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.3s ease;
+}
+
+.searchbar:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.12);
+}
+
+.search-field {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100%;
+  padding: 0 20px;
+  cursor: pointer;
+  position: relative;
+}
+
+.search-field:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  height: 25px;
+  width: 1px;
+  background-color: #ddd;
+}
+
+.search-field label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #222;
+}
+
+.search-field input {
+  border: none;
+  background: transparent;
+  padding: 0;
+  width: 150px; /* Adjust width as needed */
+  color: #717171;
+}
+
+.search-field input[type="date"] {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    width: 120px; /* Adjust for date input */
+}
+
+/* Custom styles for date input placeholder */
+.search-field input[type="date"]:not(:valid)::before {
+  content: "Add dates";
+  color: #717171;
+}
+
+
+.search-field input::placeholder {
+    color: #717171;
+}
+
+.search-field input:focus {
+  outline: none;
+}
+
+.search-button {
+  background-color: var(--primary-color);
+  color: white;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.search-button:hover {
+  background-color: var(--primary-color-hover);
+}
+
+.search-button .material-symbols-outlined {
+  font-size: 1.25rem;
+}
+
+.filter {
+  font-size: 2rem;
+  cursor: pointer;
+  color: #555;
+}
+
+/* --- Property List Styles --- */
+.propertylist {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin: 0 auto;
+  margin-top: 2rem;
+  width: 95%;
+}
+
+.property {
+  position: relative;
+  width: 100%;
+  height: 25rem;
+  overflow: hidden;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  text-decoration: none;
+  color: inherit;
+}
+
+.property img[alt="Propertyimg"] {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.4s ease;
+}
+
+.property:hover img[alt="Propertyimg"] {
+  transform: scale(1.05);
+}
+
+.property h4 {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);
+  color: white;
+  margin: 0;
+  padding: 1.5rem 1rem 1rem 1rem;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.property:hover {
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.price {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  font-weight: 300;
+}
+
+.price strong {
+    font-weight: 600;
+}
+
+
+/* --- Pagination Styles --- */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin: 3rem 0;
+}
+
+.previous_btn,
+.next_btn {
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.previous_btn:disabled,
+.next_btn:disabled {
+  background-color: #a3d9b8;
+  cursor: not-allowed;
+}
+
+.previous_btn:hover:not(:disabled),
+.next_btn:hover:not(:disabled) {
+  background-color: var(--primary-color-hover);
+}
